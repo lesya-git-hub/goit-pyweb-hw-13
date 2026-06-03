@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <p>Hi {{ username }},</p>
+
+    <p>Please confirm your email by clicking the link below:</p>
+
+    <p>
+        <a href="{{ host }}/auth/confirmed_email/{{ token }}">
+            Confirm email
+        </a>
+    </p>
+</body>
+</html>
